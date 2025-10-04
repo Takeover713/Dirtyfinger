@@ -168,7 +168,7 @@ function init_gear_sets()
     ammo="Pemphredo Tathlum",
     head="Kaykaus Mitra +1",
     body="Ebers Bliaut +3",
-    hands="Theophany Mitts +4",
+    hands="Theo. Mitts +4",
     legs="Ebers Pant. +3",
     feet="Kaykaus Boots +1",
     neck="Cleric's torque +2",
@@ -186,7 +186,7 @@ function init_gear_sets()
     ammo="Pemphredo Tathlum",
     head="Kaykaus Mitra +1",
     body="Ebers Bliaut +3",
-    hands="Theophany Mitts +4",
+    hands="Theo. Mitts +4",
     legs="Ebers Pant. +3",
     feet="Kaykaus Boots +1",
     neck="Cleric's torque +2",
@@ -203,7 +203,7 @@ function init_gear_sets()
     ammo="Pemphredo Tathlum",
     head="Kaykaus Mitra +1",
     body="Ebers Bliaut +3",
-    hands="Theophany Mitts +4",
+    hands="Theo. Mitts +4",
     legs="Ebers Pant. +3",
     feet="Kaykaus Boots +1",
     neck="Cleric's torque +2",
@@ -220,7 +220,7 @@ function init_gear_sets()
     ammo="Pemphredo Tathlum",
     head="Kaykaus Mitra +1",
     body="Ebers Bliaut +3",
-    hands="Theophany Mitts +4",
+    hands="Theo. Mitts +4",
     legs="Ebers Pant. +3",
     feet="Kaykaus Boots +1",
     neck="Cleric's torque +2",
@@ -238,7 +238,7 @@ function init_gear_sets()
     ammo="Pemphredo Tathlum",
     head="Kaykaus Mitra +1",
     body="Ebers Bliaut +3",
-    hands="Theophany Mitts +4",
+    hands="Theo. Mitts +4",
     legs="Ebers Pant. +3",
     feet="Kaykaus Boots +1",
     neck="Cleric's torque +2",
@@ -256,7 +256,7 @@ function init_gear_sets()
     ammo="Pemphredo Tathlum",
     head="Kaykaus Mitra +1",
     body="Ebers Bliaut +3",
-    hands="Theophany Mitts +4",
+    hands="Theo. Mitts +4",
     legs="Ebers Pant. +3",
     feet="Kaykaus Boots +1",
     neck="Cleric's torque +2",
@@ -273,8 +273,8 @@ function init_gear_sets()
     sub="Sors Shield",
     ammo="Pemphredo Tathlum",
     head="kaykaus mitra",
-    body="Theophany Bliaut +4",
-    hands="Theophany Mitts +4",
+    body="Theo. Bliaut +4",
+    hands="Theo. Mitts +4",
     legs="Ebers Pant. +3",
     feet="kaykaus boots",
     neck="Cleric's torque +2",
@@ -291,8 +291,8 @@ function init_gear_sets()
     sub="Sors Shield",
     ammo="Pemphredo Tathlum",
     head="kaykaus mitra",
-    body="Theophany Bliaut +4",
-    hands="Theophany Mitts +4",
+    body="Theo. Bliaut +4",
+    hands="Theo. Mitts +4",
     legs="Ebers Pant. +3",
     feet="kaykaus boots",
     neck="Cleric's torque +2",
@@ -309,8 +309,8 @@ function init_gear_sets()
     sub="Sors Shield",
     ammo="Pemphredo Tathlum",
     head="kaykaus mitra +1",
-    body="Theophany Bliaut +4",
-    hands="Theophany Mitts +4",
+    body="Theo. Bliaut +4",
+    hands="Theo. Mitts +4",
     legs="Ebers Pant. +3",
     feet="kaykaus boots +1",
     neck="Cleric's torque +2",
@@ -327,7 +327,7 @@ function init_gear_sets()
 	--Melee Curesets are used whenever your Weapons state is set to anything but None.
 	sets.midcast.MeleeCure = {ammo="Pemphredo Tathlum",
 		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Regal Earring",ear2="Glorious Earring",
-		body="Theo. Bliaut +1",hands="Kaykaus Cuffs",ring1="Naji's Loop",ring2="Mephitas's Ring +1",
+		body="Theo. Bliaut +4",hands="Kaykaus Cuffs",ring1="Naji's Loop",ring2="Mephitas's Ring +1",
 		back="Alaunus's Cape",waist="Luminary Sash",legs="Ebers Pant. +3",feet="Kaykaus Boots +1"}
 		
 	sets.midcast.MeleeCureSolace = set_combine(sets.midcast.MeleeCure, {body="Ebers Bliaut +3"})
@@ -365,7 +365,7 @@ function init_gear_sets()
     head="Vanya Hood",
     body="Ebers Bliaut +3",
     hands="Fanatic Gloves",
-    legs="Theophany pantaloons +3",
+    legs="Theo. Pantaloons +4",
     feet="Vanya Clogs",
     neck="Malison Medallion",
     waist="Bishop's Sash",
@@ -437,12 +437,12 @@ function init_gear_sets()
 
 	sets.midcast.Aquaveil = set_combine(sets.midcast['Enhancing Magic'], {main="Vadose Rod",sub="Ammurapi Shield",hands="Regal Cuffs",waist="Emphatikos Rope",legs="Shedir Seraweels"})
 
-	sets.midcast.Regen = set_combine(sets.midcast['Enhancing Magic'], {main= "Bolelabunga",sub="Ammurapi Shield",body="Piety Bliaut +1",head="Inyanga Tiara +2",hands="Ebers Mitts +3",legs="Th. Pant. +3",waist="Embla Sash",ear1="Magnetic Earring"})
+	sets.midcast.Regen = set_combine(sets.midcast['Enhancing Magic'], {main= "Bolelabunga",sub="Ammurapi Shield",body="Piety Bliaut +1",head="Inyanga Tiara +2",hands="Ebers Mitts +3",legs="Theo. Pant. +4",waist="Embla Sash",ear1="Magnetic Earring"})
 	
-	sets.midcast.Protect = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",feet="Piety Duckbills +1",ear1="Gifted Earring",waist="Sekhmet Corset"})
-	sets.midcast.Protectra = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",feet="Piety Duckbills +1",ear1="Gifted Earring",waist="Sekhmet Corset"})
-	sets.midcast.Shell = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",legs="Piety Pantaln. +1",ear1="Gifted Earring",waist="Sekhmet Corset"})
-	sets.midcast.Shellra = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",legs="Piety Pantaln. +1",ear1="Gifted Earring",waist="Sekhmet Corset"})
+	sets.midcast.Protect = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",feet="Piety Duckbills",ear1="Gifted Earring",waist="Sekhmet Corset"})
+	sets.midcast.Protectra = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",feet="Piety Duckbills",ear1="Gifted Earring",waist="Sekhmet Corset"})
+	sets.midcast.Shell = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",legs="Piety Panta. +4",ear1="Gifted Earring",waist="Sekhmet Corset"})
+	sets.midcast.Shellra = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",legs="Piety Panta. +4",ear1="Gifted Earring",waist="Sekhmet Corset"})
 	
 	sets.midcast.BarElement = {
 	main="Beneficus",
@@ -451,7 +451,7 @@ function init_gear_sets()
     head="Ebers Cap +3",
     body="Ebers Bliaut +3",
     hands="Ebers Mitts +3",
-    legs="Piety Pantaln. +1",
+    legs="Piety Panta. +4",
     feet="Ebers Duckbills +3",
     neck="Melic Torque",
     waist="Embla Sash",
@@ -508,7 +508,7 @@ function init_gear_sets()
     sub="Ammurapi Shield",
     ammo="Pemphredo Tathlum",
     head="Befouled Crown",
-    body="Theo. Bliaut +1",
+    body="Theo. Bliaut +4",
     hands="Inyan. Dastanas +2",
     legs="Inyanga Shalwar +2",
     feet="Theo. Duckbills +1",
@@ -526,7 +526,7 @@ function init_gear_sets()
     sub="Ammurapi Shield",
     ammo="Pemphredo Tathlum",
     head="Befouled Crown",
-    body="Theo. Bliaut +1",
+    body="Theo. Bliaut +4",
     hands="Inyan. Dastanas +2",
     legs="Inyanga Shalwar +2",
     feet="Theo. Duckbills +1",
