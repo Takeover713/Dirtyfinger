@@ -82,7 +82,7 @@ function init_gear_sets()
 	main="C. Palug hammer",
     sub="Sors Shield",
     ammo="Impatiens",
-    head="Piety Cap +2",
+    head="Piety Cap +3",
     body="Inyanga jubbah +2",
     hands="Fanatic Gloves",
     legs="Ebers Pant. +3",
