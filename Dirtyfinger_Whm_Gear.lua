@@ -47,6 +47,7 @@ function init_gear_sets()
 	sets.weapons.DualWeapons = {main="Yagrush",sub="Tamaxchi"}
 	sets.WakeUpWeapons = {main="Lorg Mor"}
 	
+	
     -- Precast Sets
 
     -- Fast cast sets for spells
@@ -82,7 +83,7 @@ function init_gear_sets()
 	main="C. Palug hammer",
     sub="Sors Shield",
     ammo="Impatiens",
-    head="Piety Cap +3",
+    head="Piety Cap +4",
     body="Inyanga jubbah +2",
     hands="Fanatic Gloves",
     legs="Ebers Pant. +3",
@@ -106,7 +107,8 @@ function init_gear_sets()
 	sets.precast.FC.Impact =  set_combine(sets.precast.FC, {head=empty,body="Twilight Cloak"})
 
     -- Precast sets to enhance JAs
-    sets.precast.JA.Benediction = {body="Piety Bliaut +3"}
+    sets.precast.JA.Benediction = {body="Piety Bliaut +4"}
+	sets.precast.JA.Devotion = {head="Piety Cap +4"}
 
     -- Waltz set (chr and vit)
     sets.precast.Waltz = {}
@@ -437,7 +439,7 @@ function init_gear_sets()
 
 	sets.midcast.Aquaveil = set_combine(sets.midcast['Enhancing Magic'], {main="Vadose Rod",sub="Ammurapi Shield",hands="Regal Cuffs",waist="Emphatikos Rope",legs="Shedir Seraweels"})
 
-	sets.midcast.Regen = set_combine(sets.midcast['Enhancing Magic'], {main= "Bolelabunga",sub="Ammurapi Shield",body="Piety Bliaut +3",head="Inyanga Tiara +2",hands="Ebers Mitts +3",legs="Theo. Pant. +4",waist="Embla Sash",ear1="Magnetic Earring"})
+	sets.midcast.Regen = set_combine(sets.midcast['Enhancing Magic'], {main= "Bolelabunga",sub="Ammurapi Shield",body="Piety Bliaut +4",head="Inyanga Tiara +2",hands="Ebers Mitts +3",legs="Theo. Pant. +4",waist="Embla Sash",ear1="Magnetic Earring"})
 	
 	sets.midcast.Protect = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",feet="Piety Duckbills",ear1="Gifted Earring",waist="Sekhmet Corset"})
 	sets.midcast.Protectra = set_combine(sets.midcast['Enhancing Magic'], {ring2="Sheltered Ring",feet="Piety Duckbills",ear1="Gifted Earring",waist="Sekhmet Corset"})
